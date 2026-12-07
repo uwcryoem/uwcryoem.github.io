@@ -27,6 +27,6 @@ Hardware Information
      - 512 GB
      - 1x AMD 64 cores
    * - pro5000
-     - 4x Nvidi rtx 5000 pro blackwell generation
+     - 4x Nvidia rtx 5000 Pro Blackwell generation
      - 512 GB
      - 1x AMD 64 cores
