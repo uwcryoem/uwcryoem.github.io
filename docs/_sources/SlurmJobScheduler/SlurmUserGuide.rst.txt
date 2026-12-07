@@ -295,6 +295,26 @@ Types of Nodes:
      - 2
      - Conventional GPU processing jobs
 
+   * - pro5000 
+     - 4x Nvidia rtx pro5000 Blackwell generation
+     - 512 GB
+     - 1x AMD 64 cores
+     - 2
+     - Conventional GPU processing jobs
+
+   * - desktop1
+     - none
+     - 256 GB
+     - 1x Intel 128 cores
+     - 1
+     - Open OnDemand desktop jobs
+
+   * - desktop2
+     - none
+     - 256 GB
+     - 1x Intel 128 cores
+     - 1 
+     - Open OnDemand desktop jobs
 
 
 
@@ -313,7 +333,11 @@ Types of Nodes:
 
 **r5000** - uses Nvidia RTX 5000 Ada GPUs - 2 of these compute nodes available
 
-    r5000 nodes are best uses for conventional GPU processing jobs
+    r5000 nodes are best used for conventional GPU processing jobs
+
+**pro5000** - uses Nvidia Pro 5000 Blackwell GPUs - 2 of these compute nodes available
+
+    pro5000 nodes are best used for conventional GPU processing jobs
 
 **cpu** - uses CPU only - no GPU - 4 of these compute nodes available
 

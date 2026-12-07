@@ -18,6 +18,12 @@ Helper script locations: /mnt/hpc_users/share/bin
    * - submit_to_a5000.sh
      - submits a commmand to the a5000 queue
      - submit_to_a5000.sh *your command*
+   * - submit_to_r5000.sh
+     - submits a command to the r5000 queue
+     - submit_to_r5000.sh *your command*
+   * - submit_to_pro5000.sh
+     - submits a command to the pro5000 queue 
+     - submit_to_pro5000.sh *your command*
    * - submit_to_cpu.sh
      - submits a command to the cpu queue
      - submit_to_cpu.sh 
