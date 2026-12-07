@@ -234,7 +234,7 @@ sacct: Get information about pending, completed, and running jobs
      - RUNNING 
 
 
-Command to get working directory of jobs:
+Command to get the working directory of jobs:
 
 
 .. code-block::
