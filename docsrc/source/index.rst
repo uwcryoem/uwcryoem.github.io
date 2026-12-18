@@ -33,6 +33,7 @@ UW-Madison cryo-EM HPC
    Advanced Slurm <SlurmJobScheduler/AdvancedSlurm>
    Slurm User Guide <SlurmJobScheduler/SlurmUserGuide>
    Slurm Batch Scripts <SlurmJobScheduler/SlurmBatchScripts>
+   Sbatch Options <SlurmJobScheduler/SbatchOptions>
 
 .. toctree::
    :maxdepth: 2

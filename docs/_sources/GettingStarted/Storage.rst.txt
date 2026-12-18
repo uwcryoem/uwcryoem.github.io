@@ -12,7 +12,7 @@ Globus is the recommended way to transfer files to the cluster.
 
 #. To install the Globus Connect Personal application please visit: https://www.globus.org/globus-connect-personal. 
 #. After installing Globus Connect Personal, start the application and choose Web: Transfer Files from the dropdown.
-#. This will open Globus in a web browser. On the left half of the screen you should see files on your local computer. On the right half of the screen you should search for the UW-Madison Cryo-Electron Microscopy Center HPC Access collection.
+#. This will open Globus in a web browser. On the left half of the screen you should see files on your local computer. On the right half of the screen you should search for the UW-Madison Cryo-EM Research Center HPC Access EA2 collection.
 #. In the collection, navigate to the folder you want to transfer file to. You can then drag and drop files or select a file and choose Transfer or Sync to.
 #. Finally, click the start button to being the transfer.
 
