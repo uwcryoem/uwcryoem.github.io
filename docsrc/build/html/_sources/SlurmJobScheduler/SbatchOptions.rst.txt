@@ -23,14 +23,13 @@ SBATCH Options
 
 #SBATCH --cpus-per-task=XXXthreadsXXX
 
-#SBATCH --error=XXXerrfileXXX
+**#SBATCH --error=slurm_%j.err**
 
-Specifies the filename format for error files ie: #SBATCH --error=slurm_%j.err  This will output errors to a file name slurm_*JOBID*.err in the working directory
+| Specifies the filename format for error files ie: #SBATCH --error=slurm_%j.err  This will output errors to a file name slurm_*JOBID*.err in the working directory
 
 #SBATCH --output=slurm_%j.out
 
-
-Specifies the filename format for error files ie: #SBATCH --output=slurm_%j.out  This will output errors to a file name slurm_*JOBID*.out in the working directory
+|Specifies the filename format for error files ie: #SBATCH --output=slurm_%j.out  This will output errors to a file name slurm_*JOBID*.out in the working directory
 
 #SBATCH --output=XXXoutfileXXX
 
