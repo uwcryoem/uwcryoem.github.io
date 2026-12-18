@@ -142,12 +142,10 @@
 <p>#SBATCH –nodes=1   # number of nodes</p>
 <p>#SBATCH –ntasks=XXXmpinodesXXX</p>
 <p>#SBATCH –cpus-per-task=XXXthreadsXXX</p>
-<p><strong>#SBATCH –error=slurm_%j.err</strong></p>
-<div class="line-block">
-<div class="line">Specifies the filename format for error files ie: #SBATCH –error=slurm_%j.err  This will output errors to a file name slurm_*JOBID*.err in the working directory</div>
-</div>
-<p>#SBATCH –output=slurm_%j.out</p>
-<p><a href="#id1"><span class="problematic" id="id2">|</span></a>Specifies the filename format for error files ie: #SBATCH –output=slurm_%j.out  This will output errors to a file name slurm_*JOBID*.out in the working directory</p>
+<p><strong>#SBATCH –error=slurm_%j.err</strong>
+| Specifies the filename format for error files ie: #SBATCH –error=slurm_%j.err  This will output errors to a file name slurm_*JOBID*.err in the working directory</p>
+<p><strong>#SBATCH –output=slurm_%j.out</strong>
+<a href="#id1"><span class="problematic" id="id2">|</span></a>Specifies the filename format for error files ie: #SBATCH –output=slurm_%j.out  This will output errors to a file name slurm_*JOBID*.out in the working directory</p>
 <p>#SBATCH –output=XXXoutfileXXX</p>
 <p>#SBATCH –time=0-200:00:00</p>
 <p>#SBATCH –nodes=XXXextra1XXX   # number of nodes</p>
