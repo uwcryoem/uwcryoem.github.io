@@ -134,25 +134,24 @@
 <p>–nodes: number of nodes that should run the job
 –ntasks:
 –cpus-per-task:</p>
-<p>#SBATCH –partition=a100
-#SBATCH –nodes=1   # number of nodes
-#SBATCH –ntasks=1
-#SBATCH –cpus-per-task=96</p>
-<p>#SBATCH –partition=XXXqueueXXX
-#SBATCH –nodes=1   # number of nodes
-#SBATCH –ntasks=XXXmpinodesXXX
-#SBATCH –cpus-per-task=XXXthreadsXXX
-#SBATCH –error=XXXerrfileXXX
-#SBATCH –output=XXXoutfileXXX
-#SBATCH –time=0-200:00:00
-#SBATCH –ntasks=XXXmpinodesXXX
-#SBATCH –nodes=XXXextra1XXX   # number of nodes
-#SBATCH –ntasks-per-node=XXXextra2XXX
-#SBATCH –cpus-per-task=XXXthreadsXXX
-#SBATCH –error=XXXerrfileXXX
-#SBATCH –output=XXXoutfileXXX
-#SBATCH –time=0-200:00:00
-#SBATCH –gres=gpu:4</p>
+<p>#SBATCH –partition=a100</p>
+<p>#SBATCH –nodes=1   # number of nodes</p>
+<p>#SBATCH –ntasks=1</p>
+<p>#SBATCH –cpus-per-task=96</p>
+<p>#SBATCH –partition=XXXqueueXXX</p>
+<p>#SBATCH –nodes=1   # number of nodes</p>
+<p>#SBATCH –ntasks=XXXmpinodesXXX</p>
+<p>#SBATCH –cpus-per-task=XXXthreadsXXX</p>
+<p>#SBATCH –error=XXXerrfileXXX</p>
+<p>Specifies the filename format for error files ie: #SBATCH –error=slurm_%j.err  This will output errors to a file name slurm_*JOBID*.err in the working directory</p>
+<p>#SBATCH –output=slurm_%j.out</p>
+<p>Specifies the filename format for error files ie: #SBATCH –output=slurm_%j.out  This will output errors to a file name slurm_*JOBID*.out in the working directory</p>
+<p>#SBATCH –output=XXXoutfileXXX</p>
+<p>#SBATCH –time=0-200:00:00</p>
+<p>#SBATCH –nodes=XXXextra1XXX   # number of nodes</p>
+<p>#SBATCH –ntasks-per-node=XXXextra2XXX</p>
+<p>#SBATCH –cpus-per-task=XXXthreadsXXX</p>
+<p>#SBATCH –gres=gpu:4</p>
 </section>
 
 
