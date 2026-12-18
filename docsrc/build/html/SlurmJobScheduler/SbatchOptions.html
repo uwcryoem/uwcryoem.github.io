@@ -130,28 +130,27 @@
              
   <section id="sbatch-options">
 <h1>SBATCH Options<a class="headerlink" href="#sbatch-options" title="Link to this heading"></a></h1>
-<p>–partition: partition where the job should be run</p>
-<p>–nodes: number of nodes that should run the job
-–ntasks:
-–cpus-per-task:</p>
-<p>#SBATCH –partition=a100</p>
-<p>#SBATCH –nodes=1   # number of nodes</p>
-<p>#SBATCH –ntasks=1</p>
-<p>#SBATCH –cpus-per-task=96</p>
-<p>#SBATCH –partition=XXXqueueXXX</p>
-<p>#SBATCH –nodes=1   # number of nodes</p>
-<p>#SBATCH –ntasks=XXXmpinodesXXX</p>
-<p>#SBATCH –cpus-per-task=XXXthreadsXXX</p>
-<p><strong>#SBATCH –error=slurm_%j.err</strong>
-| Specifies the filename format for error files ie: #SBATCH –error=slurm_%j.err  This will output errors to a file name slurm_*JOBID*.err in the working directory</p>
-<p><strong>#SBATCH –output=slurm_%j.out</strong>
-<a href="#id1"><span class="problematic" id="id2">|</span></a>Specifies the filename format for error files ie: #SBATCH –output=slurm_%j.out  This will output errors to a file name slurm_*JOBID*.out in the working directory</p>
-<p>#SBATCH –output=XXXoutfileXXX</p>
+<p><strong>–partition: partition where the job should be run</strong>
+<a href="#id1"><span class="problematic" id="id2">|</span></a>example:  –partition=a100</p>
+<p><strong>–nodes: number of nodes that should run the job</strong></p>
+<p><strong>–ntasks:</strong>  number of MPI</p>
+<p><strong>–ntasks-per-node:</strong></p>
+<p><strong>–cpus-per-task:</strong> threads</p>
+<p><a href="#id3"><span class="problematic" id="id4">|</span></a><strong>#SBATCH –error=slurm_%j.err</strong>
+<a href="#id5"><span class="problematic" id="id6">|</span></a>Specifies the filename format for error files ie: #SBATCH –error=slurm_%j.err  This will output errors to a file name slurm_*JOBID*.err in the working directory</p>
+<p><a href="#id7"><span class="problematic" id="id8">|</span></a><strong>#SBATCH –output=slurm_%j.out</strong>
+<a href="#id9"><span class="problematic" id="id10">|</span></a>Specifies the filename format for error files ie: #SBATCH –output=slurm_%j.out  This will output errors to a file name slurm_*JOBID*.out in the working directory</p>
 <p>#SBATCH –time=0-200:00:00</p>
-<p>#SBATCH –nodes=XXXextra1XXX   # number of nodes</p>
 <p>#SBATCH –ntasks-per-node=XXXextra2XXX</p>
 <p>#SBATCH –cpus-per-task=XXXthreadsXXX</p>
-<p>#SBATCH –gres=gpu:4</p>
+<p>#SBATCH –gres=gpu:4    This tells the job how many GPUs the job should be used <em>PER NODE</em></p>
+<p>Relion settings:</p>
+<p><strong>Number of MPI procs:</strong> This value corresponds to –ntasks in the Relion UI</p>
+<p><strong>Number of threads:</strong>  The value corresponds to cpus-per-task in the Relion UI</p>
+<p><strong>Queue name:</strong>  This value corresponds to –partition</p>
+<p><strong>Number of nodes (hosts):</strong> This value corresponds to –nodes</p>
+<p><strong>Number of MPI procs per node</strong>  This value relates to Number of MPI procs per node in the Relion UI -ntasks-per-node</p>
+<p><strong>Minimum dedicated cores per node:</strong></p>
 </section>
 
 
